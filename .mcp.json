@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tempo-studio": {
+      "type": "http",
+      "url": "https://tempostudio.tech/mcp/"
+    }
+  }
+}

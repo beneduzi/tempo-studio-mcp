@@ -1,0 +1,59 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.beneduzi/tempo-studio",
+  "title": "Tempo Studio Weather",
+  "description": "Weather forecasts, observations, satellite and alerts for Brazil and South America",
+  "version": "0.1.0",
+  "websiteUrl": "https://tempostudio.tech",
+  "icons": [
+    {
+      "src": "https://tempostudio.tech/assets/icon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://tempostudio.tech/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/beneduzi/tempo-studio-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tempostudio.tech/mcp/"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "keywords": [
+        "weather",
+        "weather forecast",
+        "precipitation",
+        "rain",
+        "temperature",
+        "satellite",
+        "GOES-19",
+        "weather alerts",
+        "Brazil",
+        "South America",
+        "GFS",
+        "AIFS",
+        "IFS",
+        "ICON",
+        "CF-1.11",
+        "IBGE",
+        "CEP",
+        "municipality",
+        "geocoding"
+      ],
+      "documentation": "https://tempostudio.tech/developers.html",
+      "llms": "https://tempostudio.tech/llms.txt",
+      "openapi": "https://tempostudio.tech/openapi.json",
+      "authentication": "oauth2.1-pkce or bearer"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+startCommand:
+  type: "http"
+  url: "https://tempostudio.tech/mcp/"
+configSchema:
+  type: "object"
+  required: []
+  properties:
+    bearerToken:
+      type: "string"
+      title: "Tempo Studio Bearer Token (optional)"
+      description: "Optional API bearer token. OAuth 2.1 with Dynamic Client Registration and PKCE S256 is supported automatically by compatible MCP clients."
+exampleConfig:
+  bearerToken: ""

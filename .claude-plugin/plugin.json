@@ -1,0 +1,14 @@
+{
+  "name": "tempo-studio-weather",
+  "version": "0.1.0",
+  "description": "Remote MCP server and Agent Skill for Tempo Studio weather forecasts (GFS, IFS, AIFS, ICON), GOES-19 satellite metadata, and INMET/CEMADEN alerts in Brazil and South America.",
+  "author": {
+    "name": "Gustavo Beneduzi",
+    "url": "https://tempostudio.tech"
+  },
+  "homepage": "https://tempostudio.tech/developers.html",
+  "repository": "https://github.com/beneduzi/tempo-studio-mcp",
+  "license": "MIT",
+  "mcpServers": "../.mcp.json",
+  "skills": "../skills"
+}
